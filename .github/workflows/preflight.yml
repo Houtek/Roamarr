@@ -18,9 +18,21 @@ jobs:
         # The fixed PR branch must be green; the as-submitted commit must fail (proves the gates bite).
         # `mut` names the G5 mutation set in mutations/ for that branch.
         include:
-          - ref: theme-test-hero
+          - ref: fix-globe-texture-url
             expect: pass
-            mut: theme-test-hero.sh
+            mut: globe-texture-url.sh
+          - ref: fix-map-hero-scrim
+            expect: pass
+            mut: map-hero-scrim.sh
+          - ref: fix-hero-actions-button
+            expect: pass
+            mut: hero-actions-button.sh
+          - ref: fix-timestamps-user-zone
+            expect: pass
+            mut: timestamps-user-zone.sh
+          - ref: fix-firefox-picker-icon
+            expect: pass
+            mut: firefox-picker-icon.sh
     steps:
       - name: Check out the gate scripts
         uses: actions/checkout@v4
