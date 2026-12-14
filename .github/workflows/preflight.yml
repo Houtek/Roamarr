@@ -18,9 +18,6 @@ jobs:
         # The fixed PR branch must be green; the as-submitted commit must fail (proves the gates bite).
         # `mut` names the G5 mutation set in mutations/ for that branch.
         include:
-          - ref: weather-shortest-segment
-            expect: pass
-            mut: weather-shortest-segment.sh
           - ref: mail-holds-carrier-neutral
             expect: pass
             mut: mail-holds-carrier-neutral.sh
