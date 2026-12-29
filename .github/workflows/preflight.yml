@@ -18,9 +18,9 @@ jobs:
         # The fixed PR branch must be green; the as-submitted commit must fail (proves the gates bite).
         # `mut` names the G5 mutation set in mutations/ for that branch.
         include:
-          - ref: i18n-markup
+          - ref: i18n-security
             expect: pass
-            mut: i18n-markup.sh
+            mut: i18n-security.sh
     steps:
       - name: Check out the gate scripts
         uses: actions/checkout@v4
