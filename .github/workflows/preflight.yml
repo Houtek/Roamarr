@@ -18,9 +18,9 @@ jobs:
         # The fixed PR branch must be green; the as-submitted commit must fail (proves the gates bite).
         # `mut` names the G5 mutation set in mutations/ for that branch.
         include:
-          - ref: mail-holds-carrier-neutral
+          - ref: i18n-backup
             expect: pass
-            mut: mail-holds-carrier-neutral.sh
+            mut: i18n-backup.sh
     steps:
       - name: Check out the gate scripts
         uses: actions/checkout@v4
